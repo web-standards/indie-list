@@ -28,6 +28,7 @@
 - [София Валитова](https://ru.ariarzer.dev/), [RSS](https://ru.ariarzer.dev/rss.xml)
 - [Татьяна Фокина](https://tatiana-fokina-blog.ru), [RSS](https://tatiana-fokina-blog.ru/feed.xml)
 - [Юля Бухвалова](http://css.yoksel.ru/), [RSS](http://css.yoksel.ru/feed.xml)
+- [Юрий Матюхин](https://ymatuhin.ru/), [RSS](https://ymatuhin.ru/feed.xml)
 
 ## Англоязычные
 
